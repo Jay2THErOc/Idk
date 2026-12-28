@@ -1,0 +1,8 @@
+{
+  "name": "Silent Delete Merge",
+  "description": "Makes the normal Delete Message button delete silently, with no separate Silent Delete button.",
+  "authors": [{ "name": "Jay2THErOc", "id": "0" }],
+  "main": "index.js",
+  "vendetta": { "icon": "ic_trash_24px" },
+  "hash": "0f95f6196f26a65a7ea7c97a99260b99ecc56711a877d2b7d4d958614bd2fe9c"
+}
